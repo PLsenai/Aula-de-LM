@@ -1,0 +1,632 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cor-primaria: rgb(110, 110, 218);
+    --fonte-principal: ;
+    --espacamento-pequeno: 0.5rem;
+
+    /* CORES */
+    --cor-verde-escuro: #263A29;
+    --cor-verde: #2E7D32;
+    --cor-verde-claro: #00a30b;
+    --cor-verde-fundo: #E8F5E9;
+    --cor-verde-medio: #1B5E20;
+    --cor-verde-suave: #C8E6C9;
+    --cor-verde-gradiente: #1d3b22;
+    --cor-verde-borda: #315c38;
+
+    --cor-preta: #111;
+    --cor-branca: #fff;
+    --cor-branca-transparente: #ffffffb7;
+    --cor-cinza-fundo: whitesmoke;
+    --cor-cinza-borda: #ddd;
+    --cor-dourada: #d3af37;
+
+    --sombra-card: rgba(0, 0, 0, 0.2);
+    --sombra-imagem: rgba(0, 0, 0, 0.5);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    background-color: var(--cor-primaria);
+    background-color: var(--cor-cinza-fundo);
+}
+
+header {
+    background-color: var(--cor-verde-escuro);
+    color: var(--cor-branca);
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    width: 100%;
+    z-index: 1;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav a {
+    color: inherit;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav a:hover {
+    color: var(--cor-branca-transparente);
+}
+
+button {
+    background-color: var(--cor-verde);
+    color: var(--cor-branca);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--cor-verde-claro);
+}
+
+.btn-cta {
+    background-color: var(--cor-verde-claro);
+    color: var(--cor-branca);
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.logo {
+    text-decoration: none;
+    color: var(--cor-branca);
+    font-size: 30px;
+}
+
+video {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.texto-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--cor-branca);
+    font-size: 90px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#funcoes {
+    min-height: 100vh;
+    padding: 120px 5%;
+    background-color: var(--cor-preta);
+    color: var(--cor-branca);
+    display: flex;
+    align-items: center;
+}
+
+.conteudo-funcoes {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.texto-funcoes {
+    width: 45%;
+}
+
+.texto-funcoes h2 {
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+.destaques {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+    font-size: 20px;
+}
+
+.texto-funcoes p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.imagem-funcoes {
+    width: 50%;
+}
+
+.imagem-funcoes img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.imagem-funcoes {
+    width: 50%;
+    padding: 20px;
+    background: linear-gradient(
+        145deg,
+        var(--cor-verde-gradiente),
+        var(--cor-preta)
+    );
+    border-radius: 25px;
+    box-shadow: 0 15px 35px var(--sombra-imagem);
+    border: 1px solid var(--cor-verde-borda);
+}
+
+.imagem-funcoes img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 15px;
+}
+
+#especificacoes {
+    min-height: 100vh;
+    padding: 120px 5%;
+    background-color: var(--cor-verde-fundo);
+}
+
+#especificacoes h2 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+#especificacoes > p {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: var(--cor-branca);
+    width: 300px;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px var(--sombra-card);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.card p {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+#depoimentos {
+    min-height: 100vh;
+    padding: 120px 5%;
+    background-color: var(--cor-verde-medio);
+    color: var(--cor-branca);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.depoimento {
+    width: 100%;
+    max-width: 1100px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.texto-depoimento {
+    width: 40%;
+}
+
+.texto-depoimento h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.texto-depoimento p {
+    font-size: 35px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.texto-depoimento span {
+    font-size: 16px;
+}
+
+.foto-depoimento img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--cor-branca);
+}
+
+.avaliacao {
+    width: 30%;
+}
+
+.avaliacao h2 {
+    font-size: 90px;
+    margin-bottom: 10px;
+    color: var(--cor-dourada);
+}
+
+.avaliacao h3 {
+    font-size: 90px;
+    color: var(--cor-dourada);
+}
+
+.avaliacao p {
+    font-size: 30px;
+    color: var(--cor-dourada);
+}
+
+#agende {
+    min-height: 100vh;
+    padding: 120px 5%;
+    background-color: var(--cor-verde-suave);
+}
+
+#agende h2 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+#agende p {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.formulario {
+    background-color: var(--cor-branca);
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form input,
+form select {
+    padding: 12px;
+    border: 1px solid var(--cor-cinza-borda);
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+form button {
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+p {
+    font-size: large;
+    text-shadow: var(--cor-preta);
+}
+
+footer {
+    background-color: var(--cor-verde-escuro);
+    padding: 20px;
+    text-align: center;
+    color: var(--cor-branca);
+}
+
+
+/* =========================
+   RESPONSIVIDADE - CELULAR
+   ========================= */
+
+@media (max-width: 480px) {
+
+    .cabecalho {
+        padding: 12px 10px;
+    }
+
+    .cabecalho h1 {
+        font-size: 18px;
+    }
+
+    .cabecalho ul {
+        gap: 8px;
+    }
+
+    .cabecalho a {
+        font-size: 12px;
+
+        padding: 5px;
+    }
+
+    #funcoes h1 {
+        font-size: 30px;
+    }
+
+    #funcoes .subtitulo {
+        font-size: 15px;
+    }
+
+    .botoes-hero {
+        flex-direction: column;
+    }
+
+    #especificacao,
+    #depoimentos,
+    #agende {
+        padding: 50px 20px;
+    }
+
+    .grid-recursos {
+        grid-template-columns: 1fr;
+    }
+
+    .card-depoimento {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #btn-topo {
+        width: 38px;
+        height: 38px;
+
+        bottom: 15px;
+        right: 15px;
+    }
+}
+
+/* ============================= */
+/* RESPONSIVIDADE - CELULAR */
+/* ============================= */
+
+@media (max-width: 767px) {
+
+    /* HEADER */
+    header {
+        padding: 15px;
+    }
+
+    .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    nav li {
+        display: inline;
+        margin-right: 0;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .btn-cta {
+        padding: 8px 12px;
+    }
+
+
+    /* VÍDEO */
+    video {
+        width: 100%;
+        height: 100vh;
+        object-fit: cover;
+    }
+
+    .texto-video {
+        width: 90%;
+        font-size: 40px;
+    }
+
+    .texto-video p {
+        font-size: 18px;
+        margin-top: 10px;
+    }
+
+
+    /* FUNÇÕES */
+    #funcoes {
+        padding: 80px 5%;
+        min-height: auto;
+    }
+
+    .conteudo-funcoes {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .texto-funcoes {
+        width: 100%;
+    }
+
+    .texto-funcoes h2 {
+        font-size: 30px;
+    }
+
+    .destaques {
+        flex-wrap: wrap;
+        gap: 10px;
+        font-size: 16px;
+    }
+
+    .texto-funcoes p {
+        font-size: 16px;
+    }
+
+    .imagem-funcoes {
+        width: 100%;
+        padding: 10px;
+    }
+
+
+    /* ESPECIFICAÇÕES / CARDS */
+    #especificacoes {
+        padding: 80px 5%;
+        min-height: auto;
+    }
+
+    #especificacoes h2 {
+        font-size: 30px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .card p {
+        font-size: 16px;
+    }
+
+
+    /* DEPOIMENTOS */
+    #depoimentos {
+        padding: 80px 5%;
+        min-height: auto;
+    }
+
+    .depoimento {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .texto-depoimento {
+        width: 100%;
+    }
+
+    .texto-depoimento h2 {
+        font-size: 28px;
+    }
+
+    .texto-depoimento p {
+        font-size: 22px;
+    }
+
+    .foto-depoimento img {
+        width: 250px;
+        height: 250px;
+    }
+
+    .avaliacao {
+        width: 100%;
+    }
+
+    .avaliacao h2 {
+        font-size: 50px;
+    }
+
+    .avaliacao h3 {
+        font-size: 35px;
+    }
+
+    .avaliacao p {
+        font-size: 20px;
+    }
+
+
+    /* FORMULÁRIO */
+    #agende {
+        padding: 80px 5%;
+        min-height: auto;
+    }
+
+    #agende h2 {
+        font-size: 30px;
+    }
+
+    #agende p {
+        font-size: 16px;
+    }
+
+    .formulario {
+        width: 100%;
+        padding: 20px;
+    }
+
+    form input,
+    form select {
+        width: 100%;
+    }
+
+
+    /* FOOTER */
+    footer {
+        padding: 15px;
+    }
+}
