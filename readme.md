@@ -44,7 +44,7 @@ sem frameworks.
 
 **(https://github.com/PLsenai/Aula-de-LM)**
 
-**(agrovant-tan.vercel.app)**
+**(https://agrovant-tan.vercel.app)**
 
 <!-- Exemplo: https://seu-usuario.github.io/landing-page-drone/ -->
 
