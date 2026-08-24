@@ -42,7 +42,7 @@ sem frameworks.
 
 ## Página publicada
 
-**[cole aqui o link da sua página no ar]**
+**(https://github.com/PLsenai/Aula-de-LM)**
 
 <!-- Exemplo: https://seu-usuario.github.io/landing-page-drone/ -->
 
@@ -90,8 +90,8 @@ media queries acrescentam o comportamento das telas maiores, a partir de **768px
 ## Como rodar localmente
 
 ```bash
-git clone [url do seu repositório]
-cd [nome da pasta]
+git clone [https://github.com/PLsenai/Aula-de-LM]
+cd [AULA DE LM]
 ```
 
 Depois é só abrir o `index.html` no navegador.
